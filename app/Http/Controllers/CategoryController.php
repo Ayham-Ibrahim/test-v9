@@ -21,6 +21,7 @@ class CategoryController extends Controller
 
     /**
      * Store a newly created resource in storage.
+     * this is for store new category
      */
     public function store(StoreCategoryRequest $request)
     {
